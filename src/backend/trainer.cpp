@@ -58,7 +58,12 @@ QString Player::decideAction(const Pokemon &opponentActive)
 // ─────────────────────────────────────────────
 QString AITrainer::decideAction(const Pokemon &opponentActive)
 {
-    auto *rng = QRandomGenerator::global();
+    return chooseAction(opponentActive, *QRandomGenerator::global());
+}
+
+QString AITrainer::chooseAction(const Pokemon &opponentActive, QRandomGenerator &random)
+{
+    auto *rng = &random;
     Pokemon *act = active();
     if (!act) return "move_0";
 
