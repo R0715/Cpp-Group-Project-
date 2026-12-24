@@ -1,0 +1,46 @@
+# 编译产物
+build/
+out/
+
+# MSVC / VS 生成文件
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+*.vscode/
+.vs/
+GeneratedFiles/
+
+# Qt 生成文件
+*.pro.user*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+*.moc
+
+# CMake 生成
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
+build-log.txt
+*.dat
+*.sqlite*
+resources/accounts.json
+resources/*_presets.json
+*.swp
+*.swo
+*~
