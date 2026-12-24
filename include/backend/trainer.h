@@ -72,6 +72,7 @@ public:
 // ─────────────────────────────────────────────
 class AITrainer : public Trainer {
 public:
+    QString chooseAction(const Pokemon &target, class QRandomGenerator &random);
     int difficulty = 1;
     QString reason;
     QString type() const override { return "AI"; }

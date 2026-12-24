@@ -14,6 +14,42 @@
 
 #define CHECK(test) do { if (!(test)) { qCritical()<<"FAIL"<<__LINE__<<#test; return 1; } } while(false)
 
+#include <QRandomGenerator>
+
+// Controlled fixtures: only the decision RNG is seeded, never the live game.
+static int checkStrategies(GameEngine &g)
+{
+    for (auto name:{"Blastoise","Charizard","Venusaur","Gengar"})
+        CHECK(g.findPokemon(name));
+    for (auto name:{"Tackle","Surf","AquaJet"})
+        CHECK(g.findMove(name));
+    for (int scenario=0; scenario<3; ++scenario) {
+        AITrainer ai;
+        ai.team={*g.findPokemon("Blastoise"),*g.findPokemon("Charizard")};
+        Pokemon target=*g.findPokemon(scenario==1?"Venusaur":"Gengar");
+        auto &p=ai.team[0];
+        p.moves[0].moveName=scenario==2?"Surf":"Tackle";
+        p.moves[0].currentPP=10;
+        p.moves[1].moveName=scenario==2?"AquaJet":"Surf";
+        p.moves[1].currentPP=scenario==1?0:10;
+        if (scenario==1) p.currentHP=1;
+        if (scenario==2) target.currentHP=1;
+        for(int level=0;level<3;++level) {
+            ai.difficulty=level;
+            QRandomGenerator random(42);
+            auto action=ai.chooseAction(target,random);
+            qInfo().noquote()<<"AI"<<scenario<<level<<action<<ai.reason;
+            CHECK(!ai.reason.isEmpty());
+            CHECK(action=="move_0" || (action=="move_1" && scenario!=1) ||
+                  (action=="switch_1" && scenario==1 && level!=0));
+            if (scenario==0 && level>0) CHECK(action=="move_1");
+            if (scenario==1 && level==2) CHECK(action=="switch_1");
+            if (scenario==2 && level>0) CHECK(action==(level==2?"move_1":"move_0"));
+        }
+    }
+    return 0;
+}
+
 int runChecks()
 {
     QStandardPaths::setTestModeEnabled(true);
@@ -22,6 +58,7 @@ int runChecks()
     CHECK(temp.isValid());
     auto &g=GameEngine::instance();
     CHECK(g.pokemonList().size()>=3);
+    CHECK(checkStrategies(g)==0);
     MainWindow window;
     g.login("test-A");
     g.player().team=g.pokemonList().mid(0,3);
