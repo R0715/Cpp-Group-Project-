@@ -1,0 +1,58 @@
+[
+    {
+        "name": "None",
+        "display": "无道具",
+        "effect": "none",
+        "value": 0.0,
+        "description": "不携带道具"
+    },
+    {
+        "name": "Leftovers",
+        "display": "吃剩的东西",
+        "effect": "heal_per_turn",
+        "value": 0.0625,
+        "description": "每回合结束时回复最大HP的1/16"
+    },
+    {
+        "name": "LifeOrb",
+        "display": "生命宝珠",
+        "effect": "power_boost",
+        "value": 1.3,
+        "description": "招式威力×1.3，但每次攻击损失最大HP的1/10"
+    },
+    {
+        "name": "ChoiceBand",
+        "display": "讲究头带",
+        "effect": "choice_atk",
+        "value": 1.5,
+        "description": "攻击×1.5，但只能使用最初选择的招式"
+    },
+    {
+        "name": "ChoiceSpecs",
+        "display": "讲究眼镜",
+        "effect": "choice_spa",
+        "value": 1.5,
+        "description": "特攻×1.5，但只能使用最初选择的招式"
+    },
+    {
+        "name": "ChoiceScarf",
+        "display": "讲究围巾",
+        "effect": "choice_spe",
+        "value": 1.5,
+        "description": "速度×1.5，但只能使用最初选择的招式"
+    },
+    {
+        "name": "FocusSash",
+        "display": "气势披带",
+        "effect": "endure",
+        "value": 0.0,
+        "description": "HP全满时受到致命伤害必定保留1点HP（一次性）"
+    },
+    {
+        "name": "WeaknessPolicy",
+        "display": "弱点保险",
+        "effect": "weakness_boost",
+        "value": 2.0,
+        "description": "被克制属性击中时，攻击和特攻各提升2级"
+    }
+]

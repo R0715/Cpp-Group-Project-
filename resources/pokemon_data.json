@@ -1,0 +1,784 @@
+[
+  {
+    "name": "Venusaur",
+    "display": "妙蛙花",
+    "type1": "Grass",
+    "type2": "Poison",
+    "hp": 80,
+    "atk": 82,
+    "def": 83,
+    "spa": 100,
+    "spd": 100,
+    "spe": 80,
+    "abilities": [
+      {
+        "name": "Overgrow",
+        "display": "茂盛",
+        "description": "HP低于1/3时草属性招式威力×1.5"
+      },
+      {
+        "name": "Chlorophyll",
+        "display": "叶绿素",
+        "description": "晴天时速度翻倍",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "EnergyBall",
+      "GigaDrain",
+      "SludgeBomb",
+      "SleepPowder",
+      "LeechSeed",
+      "Earthquake",
+      "SolarBeam",
+      "Toxic",
+      "SwordsDance",
+      "Protect",
+      "Return"
+    ]
+  },
+  {
+    "name": "Charizard",
+    "display": "喷火龙",
+    "type1": "Fire",
+    "type2": "Flying",
+    "hp": 78,
+    "atk": 84,
+    "def": 78,
+    "spa": 109,
+    "spd": 85,
+    "spe": 100,
+    "abilities": [
+      {
+        "name": "Blaze",
+        "display": "猛火",
+        "description": "HP低于1/3时火属性招式威力×1.5"
+      },
+      {
+        "name": "SolarPower",
+        "display": "太阳之力",
+        "description": "晴天时特攻×1.5，但每回合损失1/8HP",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Flamethrower",
+      "FireBlast",
+      "AirSlash",
+      "DragonClaw",
+      "SolarBeam",
+      "Earthquake",
+      "BrickBreak",
+      "WillOWisp",
+      "Roost",
+      "DragonDance",
+      "Hurricane",
+      "FirePunch"
+    ]
+  },
+  {
+    "name": "Blastoise",
+    "display": "水箭龟",
+    "type1": "Water",
+    "type2": "None",
+    "hp": 79,
+    "atk": 83,
+    "def": 100,
+    "spa": 85,
+    "spd": 105,
+    "spe": 78,
+    "abilities": [
+      {
+        "name": "Torrent",
+        "display": "激流",
+        "description": "HP低于1/3时水属性招式威力×1.5"
+      },
+      {
+        "name": "RainDish",
+        "display": "雨盘",
+        "description": "雨天时每回合回复1/16HP",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Surf",
+      "HydroPump",
+      "IceBeam",
+      "AquaJet",
+      "DarkPulse",
+      "AuraSphere",
+      "Scald",
+      "RainDance",
+      "Protect",
+      "Toxic",
+      "Earthquake"
+    ]
+  },
+  {
+    "name": "Raichu",
+    "display": "雷丘",
+    "type1": "Electric",
+    "type2": "None",
+    "hp": 60,
+    "atk": 90,
+    "def": 55,
+    "spa": 90,
+    "spd": 80,
+    "spe": 110,
+    "abilities": [
+      {
+        "name": "Static",
+        "display": "静电",
+        "description": "被接触攻击时有30%概率使对方麻痹"
+      },
+      {
+        "name": "LightningRod",
+        "display": "避雷针",
+        "description": "免疫电属性攻击并提升特攻1级",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Thunderbolt",
+      "Thunder",
+      "VoltSwitch",
+      "ThunderWave",
+      "Surf",
+      "FocusBlast",
+      "GrassKnot",
+      "NastyPlot",
+      "ThunderPunch",
+      "WildCharge",
+      "Return"
+    ]
+  },
+  {
+    "name": "Machamp",
+    "display": "怪力",
+    "type1": "Fighting",
+    "type2": "None",
+    "hp": 90,
+    "atk": 130,
+    "def": 80,
+    "spa": 65,
+    "spd": 85,
+    "spe": 55,
+    "abilities": [
+      {
+        "name": "Guts",
+        "display": "毅力",
+        "description": "陷入异常状态时攻击×1.5"
+      },
+      {
+        "name": "NoGuard",
+        "display": "无防守",
+        "description": "攻击必中，但对方的攻击也必中"
+      },
+      {
+        "name": "Steadfast",
+        "display": "不屈之心",
+        "description": "畏缩时速度提升1级",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "CloseCombat",
+      "BrickBreak",
+      "DrainPunch",
+      "Earthquake",
+      "StoneEdge",
+      "BulletPunch",
+      "KnockOff",
+      "IcePunch",
+      "FirePunch",
+      "ThunderPunch",
+      "BulkUp"
+    ]
+  },
+  {
+    "name": "Gengar",
+    "display": "耿鬼",
+    "type1": "Ghost",
+    "type2": "Poison",
+    "hp": 60,
+    "atk": 65,
+    "def": 60,
+    "spa": 130,
+    "spd": 75,
+    "spe": 110,
+    "abilities": [
+      {
+        "name": "CursedBody",
+        "display": "诅咒之躯",
+        "description": "被攻击时有30%概率使对方该招式被封印"
+      }
+    ],
+    "moves": [
+      "ShadowBall",
+      "SludgeBomb",
+      "DazzlingGleam",
+      "Thunderbolt",
+      "FocusBlast",
+      "EnergyBall",
+      "Psychic",
+      "Toxic",
+      "WillOWisp",
+      "NastyPlot",
+      "ThunderWave",
+      "Hex"
+    ]
+  },
+  {
+    "name": "Dragonite",
+    "display": "快龙",
+    "type1": "Dragon",
+    "type2": "Flying",
+    "hp": 91,
+    "atk": 134,
+    "def": 95,
+    "spa": 100,
+    "spd": 100,
+    "spe": 80,
+    "abilities": [
+      {
+        "name": "InnerFocus",
+        "display": "精神力",
+        "description": "不会畏缩"
+      },
+      {
+        "name": "Multiscale",
+        "display": "多重鳞片",
+        "description": "HP全满时受到伤害减半",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "DragonClaw",
+      "Outrage",
+      "DracoMeteor",
+      "Earthquake",
+      "FirePunch",
+      "IcePunch",
+      "ThunderPunch",
+      "Hurricane",
+      "ExtremeSpeed",
+      "Roost",
+      "DragonDance",
+      "IronHead"
+    ]
+  },
+  {
+    "name": "Tyranitar",
+    "display": "班基拉斯",
+    "type1": "Rock",
+    "type2": "Dark",
+    "hp": 100,
+    "atk": 134,
+    "def": 110,
+    "spa": 95,
+    "spd": 100,
+    "spe": 61,
+    "abilities": [
+      {
+        "name": "SandStream",
+        "display": "扬沙",
+        "description": "出场时将天气变为沙暴"
+      },
+      {
+        "name": "Unnerve",
+        "display": "紧张感",
+        "description": "对方无法食用树果",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "StoneEdge",
+      "Crunch",
+      "Earthquake",
+      "IcePunch",
+      "FirePunch",
+      "ThunderPunch",
+      "IronHead",
+      "DragonDance",
+      "BrickBreak",
+      "Surf",
+      "DarkPulse"
+    ]
+  },
+  {
+    "name": "Metagross",
+    "display": "巨金怪",
+    "type1": "Steel",
+    "type2": "Psychic",
+    "hp": 80,
+    "atk": 135,
+    "def": 130,
+    "spa": 95,
+    "spd": 90,
+    "spe": 70,
+    "abilities": [
+      {
+        "name": "ClearBody",
+        "display": "恒净之躯",
+        "description": "能力等级不会被对方降低"
+      },
+      {
+        "name": "LightMetal",
+        "display": "轻金属",
+        "description": "体重减半",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "MeteorMash",
+      "IronHead",
+      "BulletPunch",
+      "Earthquake",
+      "ZenHeadbutt",
+      "IcePunch",
+      "ThunderPunch",
+      "Psychic",
+      "FlashCannon",
+      "BrickBreak",
+      "RockSlide"
+    ]
+  },
+  {
+    "name": "Garchomp",
+    "display": "烈咬陆鲨",
+    "type1": "Dragon",
+    "type2": "Ground",
+    "hp": 108,
+    "atk": 130,
+    "def": 95,
+    "spa": 80,
+    "spd": 85,
+    "spe": 102,
+    "abilities": [
+      {
+        "name": "SandVeil",
+        "display": "沙隐",
+        "description": "沙暴时回避率提升"
+      },
+      {
+        "name": "RoughSkin",
+        "display": "粗糙皮肤",
+        "description": "被接触攻击时对方损失1/8HP",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Earthquake",
+      "DragonClaw",
+      "Outrage",
+      "StoneEdge",
+      "IronHead",
+      "FireBlast",
+      "SwordsDance",
+      "AquaTail",
+      "Crunch",
+      "PoisonJab",
+      "RockSlide"
+    ]
+  },
+  {
+    "name": "Lucario",
+    "display": "路卡利欧",
+    "type1": "Fighting",
+    "type2": "Steel",
+    "hp": 70,
+    "atk": 110,
+    "def": 70,
+    "spa": 115,
+    "spd": 70,
+    "spe": 90,
+    "abilities": [
+      {
+        "name": "Steadfast",
+        "display": "不屈之心",
+        "description": "畏缩时速度提升1级"
+      },
+      {
+        "name": "InnerFocus",
+        "display": "精神力",
+        "description": "不会畏缩"
+      },
+      {
+        "name": "Justified",
+        "display": "正义之心",
+        "description": "被恶属性攻击击中时攻击提升1级",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "CloseCombat",
+      "AuraSphere",
+      "MeteorMash",
+      "BulletPunch",
+      "IcePunch",
+      "Crunch",
+      "Earthquake",
+      "FlashCannon",
+      "DarkPulse",
+      "NastyPlot",
+      "SwordsDance",
+      "ExtremeSpeed"
+    ]
+  },
+  {
+    "name": "AlolanNinetales",
+    "display": "冰九尾",
+    "type1": "Ice",
+    "type2": "Fairy",
+    "hp": 73,
+    "atk": 67,
+    "def": 75,
+    "spa": 81,
+    "spd": 100,
+    "spe": 109,
+    "abilities": [
+      {
+        "name": "SnowCloak",
+        "display": "雪隐",
+        "description": "冰雹时回避率提升"
+      },
+      {
+        "name": "SnowWarning",
+        "display": "降雪",
+        "description": "出场时将天气变为冰雹",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "IceBeam",
+      "Blizzard",
+      "Moonblast",
+      "DazzlingGleam",
+      "FreezeDry",
+      "DarkPulse",
+      "NastyPlot",
+      "Protect",
+      "Hex",
+      "Toxic"
+    ]
+  },
+  {
+    "name": "Volcarona",
+    "display": "火神蛾",
+    "type1": "Bug",
+    "type2": "Fire",
+    "hp": 85,
+    "atk": 60,
+    "def": 65,
+    "spa": 135,
+    "spd": 105,
+    "spe": 100,
+    "abilities": [
+      {
+        "name": "FlameBody",
+        "display": "火焰之躯",
+        "description": "被接触攻击时有30%概率使对方烧伤"
+      },
+      {
+        "name": "Swarm",
+        "display": "虫之预感",
+        "description": "HP低于1/3时虫属性招式威力×1.5",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Flamethrower",
+      "FireBlast",
+      "BugBuzz",
+      "QuiverDance",
+      "GigaDrain",
+      "Psychic",
+      "Hurricane",
+      "SolarBeam",
+      "WillOWisp",
+      "Roost",
+      "Protect"
+    ]
+  },
+  {
+    "name": "Snorlax",
+    "display": "卡比兽",
+    "type1": "Normal",
+    "type2": "None",
+    "hp": 160,
+    "atk": 110,
+    "def": 65,
+    "spa": 65,
+    "spd": 110,
+    "spe": 30,
+    "abilities": [
+      {
+        "name": "Immunity",
+        "display": "免疫",
+        "description": "不会陷入中毒状态"
+      },
+      {
+        "name": "ThickFat",
+        "display": "厚脂肪",
+        "description": "受到火/冰属性伤害减半"
+      },
+      {
+        "name": "Gluttony",
+        "display": "贪吃鬼",
+        "description": "HP低于1/2时就会食用树果",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Return",
+      "Earthquake",
+      "Crunch",
+      "FirePunch",
+      "IcePunch",
+      "ThunderPunch",
+      "IronHead",
+      "BrickBreak",
+      "BulkUp",
+      "Protect",
+      "RockSlide"
+    ]
+  },
+  {
+    "name": "Gardevoir",
+    "display": "沙奈朵",
+    "type1": "Psychic",
+    "type2": "Fairy",
+    "hp": 68,
+    "atk": 65,
+    "def": 65,
+    "spa": 125,
+    "spd": 115,
+    "spe": 80,
+    "abilities": [
+      {
+        "name": "Synchronize",
+        "display": "同步",
+        "description": "被对手施加异常状态时，对手也获得相同状态"
+      },
+      {
+        "name": "Trace",
+        "display": "复制",
+        "description": "出场时复制对手的特性"
+      },
+      {
+        "name": "Telepathy",
+        "display": "心灵感应",
+        "description": "不会被队友的攻击击中",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Psychic",
+      "Psyshock",
+      "Moonblast",
+      "ShadowBall",
+      "Thunderbolt",
+      "FocusBlast",
+      "EnergyBall",
+      "CalmMind",
+      "Protect",
+      "WillOWisp"
+    ]
+  },
+  {
+    "name": "Greninja",
+    "display": "甲贺忍蛙",
+    "type1": "Water",
+    "type2": "Dark",
+    "hp": 72,
+    "atk": 95,
+    "def": 67,
+    "spa": 103,
+    "spd": 71,
+    "spe": 122,
+    "abilities": [
+      {
+        "name": "Torrent",
+        "display": "激流",
+        "description": "HP低于1/3时水属性招式威力×1.5"
+      },
+      {
+        "name": "Protean",
+        "display": "变幻自如",
+        "description": "使用招式前变为该招式的属性",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "HydroPump",
+      "Surf",
+      "DarkPulse",
+      "IceBeam",
+      "GunkShot",
+      "Uturn",
+      "ShadowSneak",
+      "WaterShuriken",
+      "Scald"
+    ]
+  },
+  {
+    "name": "Talonflame",
+    "display": "烈箭鹰",
+    "type1": "Fire",
+    "type2": "Flying",
+    "hp": 78,
+    "atk": 81,
+    "def": 71,
+    "spa": 74,
+    "spd": 69,
+    "spe": 126,
+    "abilities": [
+      {
+        "name": "FlameBody",
+        "display": "火焰之躯",
+        "description": "被接触攻击时有30%概率使对方烧伤"
+      },
+      {
+        "name": "GaleWings",
+        "display": "疾风之翼",
+        "description": "HP全满时飞行属性招式优先度+1",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "BraveBird",
+      "FlareBlitz",
+      "Uturn",
+      "SwordsDance",
+      "Roost",
+      "SteelWing",
+      "WillOWisp",
+      "Protect",
+      "Return",
+      "Toxic"
+    ]
+  },
+  {
+    "name": "Electivire",
+    "display": "电击魔兽",
+    "type1": "Electric",
+    "type2": "None",
+    "hp": 75,
+    "atk": 123,
+    "def": 67,
+    "spa": 95,
+    "spd": 85,
+    "spe": 95,
+    "abilities": [
+      {
+        "name": "MotorDrive",
+        "display": "电气引擎",
+        "description": "被电属性攻击击中时速度提升1级"
+      },
+      {
+        "name": "VitalSpirit",
+        "display": "干劲",
+        "description": "不会陷入睡眠状态",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Thunderbolt",
+      "WildCharge",
+      "IcePunch",
+      "FirePunch",
+      "Earthquake",
+      "BrickBreak",
+      "VoltSwitch",
+      "ThunderWave",
+      "Return",
+      "Psychic",
+      "FocusBlast"
+    ]
+  },
+  {
+    "name": "Dragapult",
+    "display": "多龙巴鲁托",
+    "type1": "Dragon",
+    "type2": "Ghost",
+    "hp": 88,
+    "atk": 120,
+    "def": 75,
+    "spa": 100,
+    "spd": 75,
+    "spe": 142,
+    "abilities": [
+      {
+        "name": "ClearBody",
+        "display": "恒净之躯",
+        "description": "能力等级不会被对方降低"
+      },
+      {
+        "name": "Infiltrator",
+        "display": "穿透",
+        "description": "可以穿透对方的替身/光墙/反射壁"
+      },
+      {
+        "name": "CursedBody",
+        "display": "诅咒之躯",
+        "description": "被攻击时有30%概率使对方该招式被封印",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "DragonClaw",
+      "DracoMeteor",
+      "ShadowBall",
+      "ShadowSneak",
+      "Uturn",
+      "FireBlast",
+      "Thunderbolt",
+      "Surf",
+      "DragonDance",
+      "Protect",
+      "WillOWisp"
+    ]
+  },
+  {
+    "name": "Togekiss",
+    "display": "波克基斯",
+    "type1": "Fairy",
+    "type2": "Flying",
+    "hp": 85,
+    "atk": 50,
+    "def": 95,
+    "spa": 120,
+    "spd": 115,
+    "spe": 80,
+    "abilities": [
+      {
+        "name": "Hustle",
+        "display": "活力",
+        "description": "攻击×1.5但物理招式命中率×0.8"
+      },
+      {
+        "name": "SereneGrace",
+        "display": "天恩",
+        "description": "招式追加效果概率翻倍"
+      },
+      {
+        "name": "SuperLuck",
+        "display": "超幸运",
+        "description": "容易击中要害",
+        "hidden": true
+      }
+    ],
+    "moves": [
+      "Moonblast",
+      "AirSlash",
+      "DazzlingGleam",
+      "Flamethrower",
+      "AuraSphere",
+      "Psychic",
+      "ThunderWave",
+      "Roost",
+      "NastyPlot",
+      "Protect"
+    ]
+  }
+]
